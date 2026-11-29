@@ -1,0 +1,6 @@
+{
+  "name": "Find Your PG",
+  "description": "Browse verified PG rentals, filter by location, budget, and amenities, inspect room details, and contact landlords directly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
